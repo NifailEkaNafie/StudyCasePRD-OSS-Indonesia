@@ -10,6 +10,15 @@ Format penulisan mengacu pada [Keep a Changelog](https://keepachangelog.com/id-I
 
 ---
 
+## [1.1.0] - 2026-12-19 (Release: PRD in README & GitHub Pages Web Deployment)
+
+### Added & Changed (`docs`, `build`, `deploy`)
+- **`docs(readme)`**: Menyematkan seluruh 12 bagian **Product Requirements Document (PRD)** secara langsung di dalam `README.md` dilengkapi tabel tautan kelengkapan poin `3.1` s/d `3.4`.
+- **`build(vite)`**: Mengonfigurasi `base: './'` pada `oss-mobile/vite.config.js` dan ikon relatif `./oss-icon.svg` pada `index.html` untuk kompatibilitas deployment GitHub Pages.
+- **`deploy(pages)`**: Mempublikasikan hasil build produksi `oss-mobile/dist` ke branch `gh-pages` agar aplikasi versi **PRD Only** dapat diakses langsung secara online (`https://nifailekanafie.github.io/StudyCasePRD-OSS-Indonesia/`).
+
+---
+
 ## [1.0.0] - 2026-11-22
 
 ### Added (`feat`)
